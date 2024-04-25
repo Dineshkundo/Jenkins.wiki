@@ -115,7 +115,6 @@ Run manually:
 
 ###################################################################
 ### ###Tomcat
-###################################################################
 
 sudo apt install default-jdk -y
 wget https://dlcdn.apache.org/tomcat/tomcat-10/v10.1.19/bin/apache-tomcat-10.1.19.tar.gz
